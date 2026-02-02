@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Cursor
+.cursor/
+.cursorrules
+
+# Pastas antigas (não usadas)
+old/
+old 0/
+
+# Dumps e dados temporários
+dump/
+*.csv
+*.xlsx
+*.xls
+
+# Arquivos de teste e temporários
+test_*.py
+verify_*.py
+retorno_api_*.json
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# MCP Server (gerado automaticamente)
+mcp_server.py
+
+# Arquivos SQL antigos (não usados)
+create_tables.sql
+create_schema.py
+
+# Documentação antiga (não usada)
+IMPLEMENTATION_COMPLETE.md
+docs/INSTRUCOES_RAPIDAS.md
+docs/README.md
+docs/RESUMO_FINAL.md
+docs/SETUP_COMPLETO.md
+docs/STATUS_FINAL.md
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# OS
+Thumbs.db
+.DS_Store
